@@ -1,0 +1,16 @@
+[package]
+name = "day-4"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "day4"
+path = "src/lib.rs"
+
+[[bin]]
+name = "barcode-instructions"
+path = "src/bin/barcode-instructions.rs"
+
+[[bin]]
+name = "whole-barcode-minimum-instructions"
+path = "src/bin/whole-barcode-minimum-instructions.rs"
